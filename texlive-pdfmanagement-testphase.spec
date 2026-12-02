@@ -1,9 +1,9 @@
 Name:		texlive-pdfmanagement-testphase
 Version:	72677
-Release:	1
+Release:	2
 Summary:	LaTeX PDF management testphase bundle
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/pdfmanagement-testphase
+URL:		https://ctan.org/pkg/pdfmanagement-testphase
 License:	lppl1.3c
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/pdfmanagement-testphase.r%{version}.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/pdfmanagement-testphase.doc.r%{version}.tar.xz
